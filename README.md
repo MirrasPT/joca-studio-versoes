@@ -41,13 +41,13 @@ Em vez de espalhar terminais, janelas de browser e conversas perdidas entre máq
 
 ## ⬇ Transferir agora
 
-Última versão publicada: **[v1.0.11](https://github.com/MirrasPT/joca-studio-versoes/releases/tag/v1.0.11)** · Ver todas em **[Releases](https://github.com/MirrasPT/joca-studio-versoes/releases)**
+Última versão publicada: **[v1.0.12](https://github.com/MirrasPT/joca-studio-versoes/releases/tag/v1.0.12)** · Ver todas em **[Releases](https://github.com/MirrasPT/joca-studio-versoes/releases)**
 
 | Plataforma | Arquitetura | Instalador | Integridade |
 | :--- | :--- | :--- | :--- |
-| **macOS** | Apple Silicon (`arm64`) | [Joca-Studio-1.0.11-mac-arm64.dmg](https://github.com/MirrasPT/joca-studio-versoes/releases/download/v1.0.11/Joca-Studio-1.0.11-mac-arm64.dmg) | [`.dmg.sha256`](https://github.com/MirrasPT/joca-studio-versoes/releases/download/v1.0.11/Joca-Studio-1.0.11-mac-arm64.dmg.sha256) · [`.zip`](https://github.com/MirrasPT/joca-studio-versoes/releases/download/v1.0.11/Joca-Studio-1.0.11-mac-arm64.zip) |
-| **Windows** | 64-bit (`x64`) | [Joca-Studio-1.0.11-win-x64.exe](https://github.com/MirrasPT/joca-studio-versoes/releases/download/v1.0.11/Joca-Studio-1.0.11-win-x64.exe) | [`.exe.sha256`](https://github.com/MirrasPT/joca-studio-versoes/releases/download/v1.0.11/Joca-Studio-1.0.11-win-x64.exe.sha256) |
-| **Android** | Android 12+ (`arm64-v8a`) | [Joca-Studio-1.0.11-android-arm64.apk](https://github.com/MirrasPT/joca-studio-versoes/releases/download/v1.0.11/Joca-Studio-1.0.11-android-arm64.apk) | [`.apk.sha256`](https://github.com/MirrasPT/joca-studio-versoes/releases/download/v1.0.11/Joca-Studio-1.0.11-android-arm64.apk.sha256) |
+| **macOS** | Apple Silicon (`arm64`) | [Joca-Studio-1.0.12-mac-arm64.dmg](https://github.com/MirrasPT/joca-studio-versoes/releases/download/v1.0.12/Joca-Studio-1.0.12-mac-arm64.dmg) | [`.dmg.sha256`](https://github.com/MirrasPT/joca-studio-versoes/releases/download/v1.0.12/Joca-Studio-1.0.12-mac-arm64.dmg.sha256) · [`.zip`](https://github.com/MirrasPT/joca-studio-versoes/releases/download/v1.0.12/Joca-Studio-1.0.12-mac-arm64.zip) |
+| **Windows** | 64-bit (`x64`) | [Joca-Studio-1.0.12-win-x64.exe](https://github.com/MirrasPT/joca-studio-versoes/releases/download/v1.0.12/Joca-Studio-1.0.12-win-x64.exe) | [`.exe.sha256`](https://github.com/MirrasPT/joca-studio-versoes/releases/download/v1.0.12/Joca-Studio-1.0.12-win-x64.exe.sha256) |
+| **Android** | Android 12+ (`arm64-v8a`) | [Joca-Studio-1.0.12-android-arm64.apk](https://github.com/MirrasPT/joca-studio-versoes/releases/download/v1.0.12/Joca-Studio-1.0.12-android-arm64.apk) | [`.apk.sha256`](https://github.com/MirrasPT/joca-studio-versoes/releases/download/v1.0.12/Joca-Studio-1.0.12-android-arm64.apk.sha256) |
 
 > **Dica:** depois da primeira instalação, não precisas de voltar a descarregar à mão — as três aplicações procuram e instalam novas versões diretamente a partir deste repositório.
 
@@ -97,10 +97,10 @@ Todas as aplicações consultam **exclusivamente** a release marcada como `Lates
 
 ```bash
 # macOS / Linux
-shasum -a 256 -c Joca-Studio-1.0.11-mac-arm64.dmg.sha256
+shasum -a 256 -c Joca-Studio-1.0.12-mac-arm64.dmg.sha256
 
 # Windows (PowerShell)
-(Get-FileHash .\Joca-Studio-1.0.11-win-x64.exe -Algorithm SHA256).Hash.ToLower() -eq (Get-Content .\Joca-Studio-1.0.11-win-x64.exe.sha256).Trim()
+(Get-FileHash .\Joca-Studio-1.0.12-win-x64.exe -Algorithm SHA256).Hash.ToLower() -eq (Get-Content .\Joca-Studio-1.0.12-win-x64.exe.sha256).Trim()
 ```
 
 ### Ficheiros incluídos em cada release (10 ficheiros)
@@ -115,7 +115,14 @@ shasum -a 256 -c Joca-Studio-1.0.11-mac-arm64.dmg.sha256
 
 ## 📋 Histórico de versões
 
-### [`v1.0.11`](https://github.com/MirrasPT/joca-studio-versoes/releases/tag/v1.0.11) · `2026-12-01` — *Latest*
+### [`v1.0.12`](https://github.com/MirrasPT/joca-studio-versoes/releases/tag/v1.0.12) · `2026-12-02` — *Latest*
+- **Telemóvel — nova hierarquia no Início:** projetos alinhados à esquerda com seta à direita e chats indentados para dentro; chats soltos diretamente no topo com separador visual antes dos projetos (sem pasta «Sem projeto»).
+- **Telemóvel — Olho do JOCA no centro da barra inferior:** botão circular laranja com o Olho do JOCA entre Utilização e Arquivo — toque abre o chat global do JOCA, toque longo abre Avisos (Avisos e Memória também disponíveis no menu do Início).
+- **Base T3 Code atualizada (`v0.1.14-nightly.20261202.5611`, 836 commits):** mover conversas entre projetos e máquinas ligadas, setas e texto nas anotações de imagens, citações de planos propostos, cliente OAuth próprio para MCP, favoritos no seletor de modelos no telemóvel e tradução PT-PT 100% atualizada para GT 2.0.
+- **Antigravity:** leitura dos limites de utilização da conta principal via comando oficial `agy usage`.
+- **Preview:** correção do preload das anotações em ambiente sandbox.
+
+### [`v1.0.11`](https://github.com/MirrasPT/joca-studio-versoes/releases/tag/v1.0.11) · `2026-12-01`
 - **O JOCA novo — um olho com balões:** deixa de ser uma janela de chat para passar a ser apenas o olho flutuante por cima de tudo, com os trabalhadores como pontos à volta e balões que desaparecem sozinhos. Clicar no olho mostra os trabalhadores e a linha para escrever ou falar; clique direito abre Avisos, Atividade e Memória.
 - **Atalho global de voz:** `Ctrl + Alt + Espaço` no Windows e `⌥ Espaço` no macOS para falar com o JOCA a partir de qualquer ecrã.
 - **Atualizador no macOS:** descarga passa a usar os certificados de rede do sistema (`Electron.net.fetch`), resolvendo falhas em redes com inspeção TLS.
